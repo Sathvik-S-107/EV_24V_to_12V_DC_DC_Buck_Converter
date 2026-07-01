@@ -101,6 +101,16 @@ The converter was analyzed to verify:
 <img width="1917" height="776" alt="image" src="https://github.com/user-attachments/assets/f1dc2acb-231e-4901-9096-79ebdc8bd649" />
 
 ## Simluation Results (LTspice)
+* Normal operation (24 V → 12 V output).
+<img width="1917" height="417" alt="image" src="https://github.com/user-attachments/assets/085c1d2f-69a0-412d-a877-73fc83c15353" />
+
+* Reverse polarity test (-24 V input → 0 V output).
+<img width="1917" height="430" alt="image" src="https://github.com/user-attachments/assets/1cffe8be-a7c3-4b51-a5a2-6d36513b94c2" />
+
+* TVS protection test (showing the TVS conducting under overvoltage).
+  <img width="1912" height="430" alt="image" src="https://github.com/user-attachments/assets/f97fa72c-eded-45eb-a859-c4e01073f76d" />
+
+
 
 ## Learning Outcomes
 
