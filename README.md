@@ -98,6 +98,10 @@ The converter was analyzed to verify:
 
 <img width="1007" height="497" alt="image" src="https://github.com/user-attachments/assets/b17f064e-a0da-43cd-8161-05e195c0f89d" />
 
+<img width="1917" height="776" alt="image" src="https://github.com/user-attachments/assets/f1dc2acb-231e-4901-9096-79ebdc8bd649" />
+
+## Simluation Results (LTspice)
+
 ## Learning Outcomes
 
 * Understanding buck converter operation.
