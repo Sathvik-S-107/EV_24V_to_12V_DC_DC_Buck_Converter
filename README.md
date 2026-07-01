@@ -108,7 +108,7 @@ The converter was analyzed to verify:
 <img width="1917" height="430" alt="image" src="https://github.com/user-attachments/assets/1cffe8be-a7c3-4b51-a5a2-6d36513b94c2" />
 
 * TVS protection test (showing the TVS conducting under overvoltage).
-  <img width="1912" height="430" alt="image" src="https://github.com/user-attachments/assets/f97fa72c-eded-45eb-a859-c4e01073f76d" />
+<img width="1912" height="430" alt="image" src="https://github.com/user-attachments/assets/f97fa72c-eded-45eb-a859-c4e01073f76d" />
 
 
 
